@@ -9,10 +9,10 @@ Ollama agent that understands sentences like "move the essay to Friday".
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-uvicorn backend.main:app --reload
+uvicorn backend.main:app --reload --port 8003
 ```
 
-Open <http://localhost:8000>. The database and tables are created on first start.
+Open <http://localhost:8003>. The database and tables are created on first start.
 
 Use the commands above to install dependencies and start the server.
 
