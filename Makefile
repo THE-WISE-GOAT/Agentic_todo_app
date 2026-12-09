@@ -5,4 +5,4 @@ install:
 	.venv/bin/pip install -r requirements.txt
 
 run:
-	.venv/bin/uvicorn backend.main:app --reload
+	.venv/bin/uvicorn backend.main:app --reload --port 8003
